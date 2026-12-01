@@ -1,5 +1,10 @@
 # DOMFT_net
 
+![Version](https://img.shields.io/badge/Version-1.0.1-blue)
+![Python](https://img.shields.io/badge/Language-Python-blue)
+![Access](https://img.shields.io/badge/Access-Restricted-orange)
+![Purpose](https://img.shields.io/badge/Purpose-Academic_Research-green)
+
 ## Overview
 
 DOMFT_net is a Python package designed for molecular network construction, topological analysis, and feature extraction of dissolved organic matter (DOM).
