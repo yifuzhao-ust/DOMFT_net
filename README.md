@@ -32,4 +32,4 @@ This repository serves as a public introduction to the software framework and it
 
 ## Contact
 
-For software access, technical inquiries, or potential research collaborations, please contact the developer.
+Curious about DOMFT_net? Have a question, a research idea, or a potential collaboration in mind? Drop me a line — I'd be happy to hear from you!
